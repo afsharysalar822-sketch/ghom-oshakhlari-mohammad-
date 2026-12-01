@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فریم‌魔 | استودیو ساخت ویدیو با هوش مصنوعی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--bg:#0b1020;--panel:#141d33;--line:#2a3857;--text:#f4f6ff;--muted:#a2afc9;--purple:#9275ff;--cyan:#47d9cf}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#292451 0,transparent 40%),var(--bg);color:var(--text);font-family:Vazirmatn,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:25px 20px 55px}.top{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--purple),var(--cyan));display:grid;place-items:center;color:#101528}.free{font-size:12px;color:#83f0d9;border:1px solid #28796f;background:#12322f;padding:7px 12px;border-radius:30px}
+.hero{text-align:center;padding:43px 0 30px}.hero h1{font-size:clamp(28px,5vw,44px);margin:0 0 10px}.hero h1 span{background:linear-gradient(90deg,#b09cff,#53e0d4);color:transparent;background-clip:text}.hero p{color:var(--muted);margin:0}
+.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:19px}.card{background:linear-gradient(150deg,#192440,#121a2e);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 18px 55px #0003}.card h2{font-size:17px;margin:0 0 17px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:17px}.tab{border:1px solid var(--line);background:#10182a;color:var(--muted);border-radius:12px;padding:11px 4px;font:inherit;font-size:13px;cursor:pointer}.tab.active{background:#332b60;border-color:#8872ee;color:#fff}
+.drop{border:1.5px dashed #526184;background:#0e1729;border-radius:16px;min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:17px;cursor:pointer}.drop:hover{border-color:var(--cyan)}.drop .icon{font-size:29px}.drop strong{font-size:14px;margin-top:5px}.drop small{color:var(--muted);margin-top:6px}.drop input{display:none}.preview{max-width:100%;max-height:165px;border-radius:12px;margin-top:10px;display:none}
+.field{margin-top:15px}.field label{display:block;font-size:13px;margin-bottom:7px;color:#dce4f8}.field input[type=text],.field select,.field textarea{width:100%;background:#0d1628;border:1px solid var(--line);border-radius:11px;padding:11px;color:white;font:inherit;outline:none}.field textarea{min-height:75px;resize:vertical}.field input[type=file]{width:100%;font:12px Vazirmatn;color:var(--muted)}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.range{display:flex;align-items:center;gap:10px}.range input{width:100%;accent-color:var(--purple)}.range span{font-size:12px;color:var(--cyan)}
+.primary{width:100%;border:0;border-radius:13px;padding:14px;background:linear-gradient(100deg,#9275ff,#43d3c9);color:#091321;font:800 15px Vazirmatn;cursor:pointer;margin-top:19px}.primary:disabled{opacity:.55;cursor:wait}
+.notice{font-size:11px;color:var(--muted);line-height:1.9;margin-top:11px}.result{min-height:345px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#0d1628;border:1px solid var(--line);border-radius:16px;padding:20px}.result .big{font-size:45px}.result p{color:var(--muted);font-size:13px;max-width:300px}.progress{width:100%;height:8px;background:#293653;border-radius:10px;overflow:hidden;margin-top:12px;display:none}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--purple),var(--cyan));transition:width .3s}.status{font-size:12px;color:var(--cyan);margin-top:10px;min-height:20px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:17px}.feature{background:#121b2f;border:1px solid var(--line);padding:13px;border-radius:14px}.feature b{display:block;font-size:12px;margin:5px 0}.feature small{color:var(--muted);font-size:11px;line-height:1.8}.pill{display:inline-block;background:#203c39;color:#8af0d8;border-radius:20px;padding:4px 9px;font-size:11px;margin-top:8px}
+footer{text-align:center;color:#71809f;font-size:11px;margin-top:25px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.features{grid-template-columns:1fr}.hero{padding-top:30px}.top{gap:10px}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand"><div class="logo">✦</div> فریم‌魔</div><div class="free">تبدیل عکس به ویدیو · ۴ تا ۱۲ ثانیه</div></header>
+<section class="hero"><h1>عکس و ویدیوت رو به <span>اثر هوش مصنوعی</span> تبدیل کن</h1><p>از عکس ویدیو بساز، چهره را در ویدیو جایگزین کن و صدا و گویندگی اضافه کن.</p></section>
+<div class="layout">
+<section class="card"><h2>ساخت ویدیوی جدید</h2>
+<div class="tabs">
+<button class="tab active" data-mode="image">🖼️ عکس به ویدیو</button>
+<button class="tab" data-mode="face">🎭 تعویض چهره</button>
+<button class="tab" data-mode="voice">🎙️ صداگذاری</button>
+</div>
+<div class="drop" id="drop"><div class="icon">⬆️</div><strong id="uploadTitle">عکس موردنظرت رو انتخاب کن</strong><small id="uploadHint">JPG، PNG یا WEBP · حداکثر پیشنهادی ۱۰ مگابایت</small><img id="preview" class="preview"><input id="imageFile" type="file" accept="image/*"></div>
+<div class="field" id="videoField" style="display:none"><label>ویدیوی اصلی برای تعویض چهره</label><input id="videoFile" type="file" accept="video/*"></div>
+<div class="field" id="audioField"><label>فایل صدای دلخواه (اختیاری)</label><input id="audioFile" type="file" accept="audio/*"></div>
+<div class="field"><label id="promptLabel">توضیح حرکت ویدیو</label><textarea id="prompt" placeholder="مثلاً: سوژه لبخند بزند، موها کمی در باد حرکت کنند و دوربین آرام نزدیک شود..."></textarea></div>
+<div class="row"><div class="field"><label>مدت ویدیو (رایگان)</label><select id="duration"><option value="5">۵ ثانیه</option><option value="10">۱۰ ثانیه</option><option value="15">۱۵ ثانیه</option><option value="20">۲۰ ثانیه</option><option value="30" selected>۳۰ ثانیه</option></select></div>
+<div class="field"><label>نسبت تصویر</label><select id="ratio"><option>عمودی 9:16</option><option>مربعی 1:1</option><option>افقی 16:9</option></select></div></div>
+<div class="field" id="voiceField"><label>صدای گوینده</label><select id="voice"><option>صدای زنانه فارسی</option><option>صدای مردانه فارسی</option><option>صدای طبیعی انگلیسی</option><option>بدون صدا</option></select></div>
+<div class="field" id="speechField"><label>متن گویندگی (اختیاری)</label><input id="speech" type="text" placeholder="متنی که می‌خواهی در ویدیو گفته شود..."></div>
+<button class="primary" id="generate">✦ ساخت ویدیو</button>
+<p class="notice">تبدیل عکس به ویدیو از طریق Agnes API انجام می‌شود. تعویض چهره و تولید صدا به سرویس‌های جداگانه و تنظیم کلیدهای اختصاصی نیاز دارند. کلید API فقط روی سرور نگهداری می‌شود. از چهره افراد فقط با رضایت آن‌ها استفاده کن.</p>
+</section>
+<section class="card"><h2>پیش‌نمایش ویدیو</h2><div class="result" id="result"><div class="big">▶</div><strong>خروجی پروژه اینجا نمایش داده می‌شود</strong><p>فایل‌ها را انتخاب کن و تنظیماتت را انجام بده. پس از تکمیل پردازش، ویدیوی واقعی اینجا نمایش داده می‌شود.</p><div class="progress" id="progress"><div class="bar" id="bar"></div></div><div class="status" id="status"></div></div>
+<div class="features"><div class="feature">🪄<b>تبدیل عکس به ویدیو</b><small>جان‌بخشی به تصویر با حرکت دوربین و سوژه</small><span class="pill">۴ تا ۱۲ ثانیه · بسته به سهمیه سرویس</span></div><div class="feature">🎭<b>تعویض چهره</b><small>جایگزینی چهره در ویدیوی انتخابی با اجازه صاحب تصویر</small></div><div class="feature">🔊<b>صدا و گویندگی</b><small>آپلود صدا یا افزودن متن برای گویندگی</small></div></div>
+</section></div><footer>فریم‌魔 · استودیوی خلاقیت با هوش مصنوعی</footer></main>
+<script>
+const tabs=[...document.querySelectorAll('.tab')],imageFile=document.getElementById('imageFile'),drop=document.getElementById('drop'),preview=document.getElementById('preview');
+let mode='image';
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.remove('active'));t.classList.add('active');mode=t.dataset.mode;
+document.getElementById('videoField').style.display=mode==='face'?'block':'none';
+document.getElementById('voiceField').style.display=mode==='image'?'block':'block';
+document.getElementById('audioField').style.display=mode==='voice'?'block':'block';
+document.getElementById('uploadTitle').textContent=mode==='face'?'عکس چهره مرجع را انتخاب کن':mode==='voice'?'تصویر موردنظر برای ویدیو را انتخاب کن':'عکس موردنظرت رو انتخاب کن';
+document.getElementById('uploadHint').textContent=mode==='face'?'یک تصویر واضح از چهره · JPG یا PNG':'JPG، PNG یا WEBP · حداکثر پیشنهادی ۱۰ مگابایت';
+document.getElementById('promptLabel').textContent=mode==='face'?'توضیحات تعویض چهره':mode==='voice'?'توضیحات صداگذاری':'توضیح حرکت ویدیو';
+}));
+drop.addEventListener('click',()=>imageFile.click());
+imageFile.addEventListener('change',()=>{const f=imageFile.files[0];if(!f)return;if(!f.type.startsWith('image/')){alert('لطفاً فایل عکس انتخاب کن.');return}preview.src=URL.createObjectURL(f);preview.style.display='block';drop.querySelector('.icon').style.display='none';drop.querySelector('strong').textContent=f.name;});
+async function fileDataURL(file){return await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
+async function pollVideo(videoId,model,btn,status,bar){
+  for(let i=0;i<90;i++){
+    await new Promise(r=>setTimeout(r,10000));
+    const r=await fetch('/.netlify/functions/video-status?video_id='+encodeURIComponent(videoId));
+    const d=await r.json(); if(!r.ok) throw new Error(d.error||'خطا در بررسی وضعیت ویدیو');
+    const st=d.status||'در صف انتظار'; status.textContent='وضعیت ساخت: '+st; bar.style.width=Math.min(95,5+i)+'%';
+    if(st==='completed'||d.video_url||d.url){const url=d.video_url||d.url;document.getElementById('result').innerHTML='<strong>ویدیوی آماده شد</strong><video controls playsinline style="max-width:100%;max-height:300px;margin-top:12px" src="'+url+'"></video><a class="pill" style="margin-top:12px" href="'+url+'" target="_blank" rel="noopener">باز کردن / دانلود ویدیو</a>';return}
+    if(st==='failed') throw new Error(d.error||'ساخت ویدیو ناموفق بود');
+  }
+  throw new Error('ساخت ویدیو بیش از زمان انتظار طول کشید؛ بعداً دوباره وضعیت را بررسی کن.');
+}
+document.getElementById('generate').addEventListener('click',async()=>{
+ const img=imageFile.files[0],vid=document.getElementById('videoFile').files[0];
+ const btn=document.getElementById('generate'),bar=document.getElementById('bar'),progress=document.getElementById('progress'),status=document.getElementById('status');
+ if(mode==='face'){alert('تعویض چهره هنوز به سرویس جداگانه و کلید API مخصوص خودش نیاز دارد؛ در این فایل عمداً خروجی جعلی نمایش داده نمی‌شود.');return}
+ if(mode==='voice'){alert('صداگذاری و تولید گفتار به سرویس صوتی جداگانه نیاز دارد.');return}
+ if(!img){alert('اول یک عکس انتخاب کن.');return}
+ if(img.size>8*1024*1024){alert('لطفاً عکسی کوچک‌تر از ۸ مگابایت انتخاب کن.');return}
+ btn.disabled=true;btn.textContent='در حال ارسال به موتور...';progress.style.display='block';bar.style.width='8%';status.textContent='در حال آماده‌سازی عکس...';
+ try{
+  const data=await fileDataURL(img); const secs=Math.max(4,Math.min(12,Number(document.getElementById('duration').value)||5));
+  const ratio=document.getElementById('ratio').value.includes('9:16')?'9:16':document.getElementById('ratio').value.includes('1:1')?'1:1':'16:9';
+  const r=await fetch('/.netlify/functions/create-video',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:document.getElementById('prompt').value||'Animate this image naturally with subtle realistic motion and cinematic camera movement.',image:data,seconds:secs,aspect_ratio:ratio})});
+  const d=await r.json();if(!r.ok)throw new Error(d.error||'ارسال درخواست ناموفق بود');
+  const id=d.video_id||d.id||d.task_id;if(!id)throw new Error('شناسه ویدیو از سرویس دریافت نشد');
+  status.textContent='درخواست ثبت شد؛ منتظر آماده‌شدن ویدیو بمان...';bar.style.width='15%';await pollVideo(id,'agnes-video-2.5-flash',btn,status,bar);
+ }catch(e){status.textContent='خطا: '+e.message;alert(e.message)}finally{btn.disabled=false;btn.textContent='✦ ساخت ویدیو'}
+});
+</script></body></html>
